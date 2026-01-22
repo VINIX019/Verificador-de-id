@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    text-align: center;
+    margin-top: -1.5rem;
+}
+body{
+    background-color: rgb(180, 248, 225);
+}
+#container{
+    text-align: center;
+    padding: 5rem;
+    border-radius: 5px;
+    width: 150px;
+    margin: 4rem auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(164, 247, 247);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+#nome{
+    width: 14.5rem;
+    border-radius: 7px;
+    padding: 7px;
+    margin-top: 1rem;
+    margin-bottom: -2rem;
+}
+#id{
+    margin: 1rem;
+    padding: 7px;
+    border-radius: 7px;
+}
+#criarId{
+    padding: 7px;
+    border-radius: 7px;
+}
+h2{
+    margin-top: -1rem;
+    text-align: center;
+
+}
+#container2{
+    text-align: center;
+    padding: 5rem;
+    border-radius: 5px;
+    width: 150px;
+    margin: 2rem auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color:rgb(164, 247, 247);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+#verificarId{
+    border-radius: 7px;
+    padding: 7px;
+    width: 9.6rem;
+    margin-top: 1rem;
+}
+#botao2{
+    text-align: center;
+    align-items: center;
+    margin: 1rem;
+    padding: 7px;
+    border-radius: 7px;
+}
